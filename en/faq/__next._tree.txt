@@ -1,5 +1,5 @@
-:HL["/takashima-sushi/_next/static/chunks/05pxk8r8uaqua.css","style"]
+:HL["/takashima-sushi/_next/static/chunks/39ta-sw6yjhzi.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"faq","h":96,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["admin"]},"h":131184,"c":"$Q2"}]]
-0:{"b":"93Feo69eDmTUHETQPwA13","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"j1t2QsauhqRiamlh_u369","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
