@@ -1,4 +1,4 @@
 :HL["/takashima-sushi/_next/static/chunks/05pxk8r8uaqua.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"ja","s":["admin"]},"h":131184,"c":"$Q2"}]]
-0:{"b":"_nUiMXpxPqmBMxf7tX-3W","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"Td7zrDoSV46VtWykdB5pP","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
